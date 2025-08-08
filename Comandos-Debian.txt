@@ -1,0 +1,45 @@
+ptf@PTF:~$ ls
+ptf@PTF:~$ mkdir test
+ptf@PTF:~$ ls
+test
+ptf@PTF:~$ cd test
+ptf@PTF:~/test$ pwd
+/home/ptf/test
+ptf@PTF:~/test$ mkdir test2
+ptf@PTF:~/test$ rmdir test2
+ptf@PTF:~/test$ ls
+ptf@PTF:~/test$ vim pedro.txt
+-bash: vim: command not found
+ptf@PTF:~/test$ vi pedro.txt
+
+[No write since last change]
+/bin/bash: line 1: quit: command not found
+
+shell returned 127
+
+Press ENTER or type command to continue
+ptf@PTF:~/test$ ls
+pedro.txt
+ptf@PTF:~/test$ cat pedro.txt
+
+blablabla:
+
+ptf@PTF:~/test$ cp pedro.txt pedro2.txt
+ptf@PTF:~/test$ ls
+pedro2.txt  pedro.txt
+ptf@PTF:~/test$ ls | grep 2
+pedro2.txt
+ptf@PTF:~/test$ ls | grep p
+pedro2.txt
+pedro.txt
+ptf@PTF:~/test$ nano pedro
+pedro2.txt  pedro.txt
+ptf@PTF:~/test$ nano pedro.txt
+ptf@PTF:~/test$ cat pedro.txt
+
+blablabla:quequeque
+ptf@PTF:~/test$ echo oi
+oi
+ptf@PTF:~/test$ echo oi meu nome é pedro e o seu??
+oi meu nome é pedro e o seu??
+ptf@PTF:~/test$
